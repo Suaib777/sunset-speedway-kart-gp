@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Speedway GP — Kart Racer</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #1b1035; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+          background: radial-gradient(120% 120% at 50% 0%, #3b1d63 0%, #1b1035 60%, #0d0722 100%); }
+  canvas { display: block; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 3px rgba(255,183,94,.35); }
+  #hint { position: fixed; left: 0; right: 0; bottom: 10px; text-align: center; color: #ffd9a8;
+          font: 600 13px/1.4 system-ui, sans-serif; letter-spacing: .04em; opacity: .85; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<div id="hint">WASD / arrows drive &nbsp;·&nbsp; SPACE or click use item &nbsp;·&nbsp; SHIFT drift &nbsp;·&nbsp; mouse steers while held &nbsp;·&nbsp; R restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
