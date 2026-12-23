@@ -1,14 +1,19 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Sunset Speedway GP — the entry program for best-kart-racer-game-20261222-1600.
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// The game itself lives in game/: a self-contained kart racer in plain
+// JavaScript and Canvas (index.html plus ES modules under game/src/), played
+// offline in a desktop browser with WASD/arrows or the mouse. Eight karts
+// race three laps of a sunset coastal circuit against AI rivals, grabbing
+// item boxes (turbo pepper, bubble shield, sticky syrup, rocket melon) and
+// boost pads, with live positions, a lap counter, a minimap and synthesized
+// engine sound. The four staged screenshots in screenshots/ (start grid,
+// boost racing, item use, confetti finish) are captured by shots.mjs.
+//
+// This program hands the entry in: it copies game/ and screenshots/ beside
+// this file into the output directory and writes dossier.json there, the
+// summary the judge reads, using the vendored make.fun library.
+//
+// Play it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 

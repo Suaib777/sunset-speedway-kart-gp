@@ -17,7 +17,7 @@ const chrome = spawn(CHROME, [
   '--headless=new', '--no-sandbox', '--disable-gpu',
   '--enable-unsafe-swiftshader', '--use-angle=swiftshader',
   `--remote-debugging-port=${CDP_PORT}`,
-  '--window-size=1320,860', '--hide-scrollbars', 'about:blank',
+  '--window-size=1280,800', '--hide-scrollbars', 'about:blank',
 ], { stdio: 'ignore' });
 
 const problems = [];
@@ -81,7 +81,7 @@ try {
   await send('Runtime.enable');
   await send('Network.enable');
   await send('Emulation.setDeviceMetricsOverride', {
-    width: 1320, height: 860, deviceScaleFactor: 1, mobile: false,
+    width: 1280, height: 800, deviceScaleFactor: 1, mobile: false,
   });
 
   await capture('1-grid.jpg', '?shot=grid', 2200);
